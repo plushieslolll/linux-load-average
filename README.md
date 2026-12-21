@@ -18,6 +18,20 @@ python3 linux-load-average.py 4 2.8 4.0 5.2
 15m 1.30 per CPU
 ```
 
+## JSON Lines
+
+Write load by time window as newline-delimited JSON for use in scripts. The default text output stays unchanged.
+
+```sh
+python3 linux-load-average.py --jsonl 4 2.8 4.0 5.2
+```
+
+First output record
+
+```json
+{"minutes": 1, "load": 2.8, "cpus": 4, "per_cpu": 0.7}
+```
+
 ## Test
 
 Run `python3 test_cli.py` to check the command line examples.
